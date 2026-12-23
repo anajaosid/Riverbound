@@ -1,1 +1,26 @@
-<!doctype html><html><body style="margin:0"><canvas id="c"></canvas><script type="module" src="/src/dev.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>RIVERBOUND</title>
+<style>html,body{background:#10201c;height:100%;margin:0;overflow:hidden}#c{touch-action:none;outline:none;width:100vw;height:100vh;display:block}#load{text-align:center;color:#e9dfc6;background:#10201c;place-content:center;gap:18px;font:17px Georgia,serif;transition:opacity 1.2s;display:grid;position:fixed;inset:0}#load h1{letter-spacing:.12em;margin:0;font-size:44px;font-weight:400}#load div{background:#35514a;width:260px;height:2px;margin:auto}#load i{transform-origin:0 0;background:#d9b56c;height:100%;display:block;transform:scaleX(0)}#load p{min-height:1.4em;margin:0}#load.gone{opacity:0;pointer-events:none}#load p{max-width:34em;padding:0 24px;line-height:1.5}#keys{color:#e9dfc6;text-align:center;opacity:0;pointer-events:none;background:#10201cb8;border-radius:4px;width:max-content;max-width:90vw;padding:8px 18px;font:15px Georgia,serif;transition:opacity 1s;position:fixed;bottom:28px;left:50%;transform:translate(-50%)}#keys.on{opacity:1}#keys b{color:#d9b56c;font-weight:400}</style>
+<script>
+// Never leave a blank page: if the game code cannot be fetched, say why.
+addEventListener('error', function (e) {
+  if (!e.target || e.target.tagName !== 'SCRIPT') return;
+  var src = e.target.src || '', why;
+  if (location.protocol === 'file:') why = 'The game cannot run by opening this file directly. Browsers only allow it from a web address, such as GitHub Pages.';
+  else if (src.indexOf('/src/') > 0) why = 'This is the source code of the game, which a browser cannot run. Upload the contents of the riverbound-website folder instead.';
+  else why = 'The game file ' + src.split('/').pop() + ' is missing. Check that the assets folder was uploaded next to index.html.';
+  document.querySelector('#load p').textContent = why;
+}, true);
+</script>
+  <script type="module" crossorigin src="./assets/app/index-CcEE3Ug0.js"></script>
+</head>
+<body>
+<canvas id="c" tabindex="0"></canvas>
+<div id="load"><h1>RIVERBOUND</h1><div><i></i></div><p></p></div>
+<div id="keys"><b>W A S D</b> move &nbsp; <b>Mouse</b> look &nbsp; <b>Shift</b> run &nbsp; <b>Space</b> sit, or dive in water &nbsp; <b>Q</b> squeak</div>
+</body>
+</html>
