@@ -1,0 +1,42 @@
+RIVERBOUND uses work by other people. Thank you.
+
+MIT License
+  three.js, Copyright (c) 2010-2026 three.js authors
+  Microsoft Rocketbox avatars, animals and animations, Copyright (c) 2020 Microsoft
+  meshoptimizer decoder, Copyright (c) 2016-2026 Arseny Kapoulkine
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy
+  of this software and associated documentation files (the "Software"), to deal
+  in the Software without restriction, including without limitation the rights
+  to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+  copies of the Software, and to permit persons to whom the Software is
+  furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all
+  copies or substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+  AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+  SOFTWARE.
+
+Creative Commons Attribution (https://creativecommons.org/licenses/by/4.0/). All were changed for this game.
+  Capybara by Ear.Rodriguez; macaw by Miguelangelo Rosario;
+  butterfly by Lancaster Modelagem 3D; frog by rougher; coati from Poly by Google, saved by IronEqual;
+  bulldozer by bertanbaday; excavator by RhymOne; truck by Ciolan-T. Sebastian; canoe by EmilyCossette
+  (from Sketchfab, through the Objaverse collection)
+
+Creative Commons Attribution-NonCommercial (https://creativecommons.org/licenses/by-nc/4.0/). Changed for this game.
+  Turtle, after Model 64A - Eastern Painted Turtle by DigitalLife3D
+
+Creative Commons Attribution 3.0 (https://creativecommons.org/licenses/by/3.0/)
+  FluidR3 GM instrument samples, packaged by MIDI.js Soundfonts
+
+CC0
+  Poly Haven models and materials; "Light Rain Distant Thunder" by kvgarlic
+
+SIL Open Font License 1.1 (https://openfontlicense.org)
+  IM Fell English by Igino Marini; Alegreya Sans by Juan Pablo del Peral, Huerta Tipografica

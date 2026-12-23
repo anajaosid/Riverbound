@@ -1,0 +1,768 @@
+{
+ "intro": {
+  "text": "Before the road had a name, there was a river. And the river had a family. She was the smallest of them, very nearly. I have told this story a great many times. This is the part I like best.",
+  "secs": 16.4,
+  "hash": "48744e9181b69f48",
+  "cues": [
+   [
+    0.11,
+    3.38,
+    "Before the road had a name, there was a river."
+   ],
+   [
+    3.8,
+    5.83,
+    "And the river had a family."
+   ],
+   [
+    6.24,
+    9.24,
+    "She was the smallest of them, very nearly."
+   ],
+   [
+    9.65,
+    13.06,
+    "I have told this story a great many times."
+   ],
+   [
+    13.46,
+    16.3,
+    "This is the part I like best."
+   ]
+  ]
+ },
+ "p_home": {
+  "text": "Morning, on the old river. Nobody here had ever been in a hurry.",
+  "secs": 5.93,
+  "hash": "3815033654b6bc2e",
+  "cues": [
+   [
+    0.11,
+    2.42,
+    "Morning, on the old river."
+   ],
+   [
+    2.82,
+    5.82,
+    "Nobody here had ever been in a hurry."
+   ]
+  ]
+ },
+ "p_nib": {
+  "text": "Her brother Nib slept through most of his childhood. He would not thank me for saying so.",
+  "secs": 7.24,
+  "hash": "02aad3e4a98fdb4f",
+  "cues": [
+   [
+    0.11,
+    3.72,
+    "Her brother Nib slept through most of his childhood."
+   ],
+   [
+    4.11,
+    7.12,
+    "He would not thank me for saying so."
+   ]
+  ]
+ },
+ "p_water": {
+  "text": "Capybaras are made for two worlds. On land they are polite. In the water, they are something else entirely.",
+  "secs": 9.83,
+  "hash": "98130c699eff9795",
+  "cues": [
+   [
+    0.11,
+    3.11,
+    "Capybaras are made for two worlds."
+   ],
+   [
+    3.51,
+    5.57,
+    "On land they are polite."
+   ],
+   [
+    5.97,
+    9.71,
+    "In the water, they are something else entirely."
+   ]
+  ]
+ },
+ "p_family": {
+  "text": "They sat together, mornings and evenings. That is most of what a family is.",
+  "secs": 6.83,
+  "hash": "52c21af38433b8d5",
+  "cues": [
+   [
+    0.11,
+    3.24,
+    "They sat together, mornings and evenings."
+   ],
+   [
+    3.64,
+    6.74,
+    "That is most of what a family is."
+   ]
+  ]
+ },
+ "p_machine": {
+  "text": "And then the forest made a sound it had never made before.",
+  "secs": 4.34,
+  "hash": "d13122324fd260b7",
+  "cues": [
+   [
+    0.11,
+    4.22,
+    "And then the forest made a sound it had never made before."
+   ]
+  ]
+ },
+ "c1_start": {
+  "text": "In the morning there were footprints on the trail. Long ones, with a pattern pressed into them, like the bark of no tree she knew.",
+  "secs": 9.19,
+  "hash": "cf4ec4171ad047b4",
+  "cues": [
+   [
+    0.11,
+    3.14,
+    "In the morning there were footprints on the trail."
+   ],
+   [
+    3.55,
+    6.17,
+    "Long ones, with a pattern pressed into them,"
+   ],
+   [
+    6.17,
+    9.08,
+    "like the bark of no tree she knew."
+   ]
+  ]
+ },
+ "c1_mara": {
+  "text": "Her name was Mara. She had come to count things, because counting was the only way anyone would listen.",
+  "secs": 7.91,
+  "hash": "7ad8ef3dca7cc094",
+  "cues": [
+   [
+    0.11,
+    2.0,
+    "Her name was Mara."
+   ],
+   [
+    2.4,
+    5.75,
+    "She had come to count things, because counting was the only way"
+   ],
+   [
+    5.75,
+    7.79,
+    "anyone would listen."
+   ]
+  ]
+ },
+ "c1_notebook": {
+  "text": "A notebook is a strange thing to a capybara. It smells of rain, and coffee, and worry.",
+  "secs": 7.62,
+  "hash": "37beaa30ede1e06a",
+  "cues": [
+   [
+    0.11,
+    3.49,
+    "A notebook is a strange thing to a capybara."
+   ],
+   [
+    3.88,
+    7.51,
+    "It smells of rain, and coffee, and worry."
+   ]
+  ]
+ },
+ "c1_lead": {
+  "text": "There is a way of walking that means, follow me. You don't need a language for it. You only have to look back.",
+  "secs": 9.34,
+  "hash": "b2f1b162e918542a",
+  "cues": [
+   [
+    0.11,
+    2.15,
+    "There is a way of walking that means,"
+   ],
+   [
+    2.15,
+    3.4,
+    "follow me."
+   ],
+   [
+    3.81,
+    6.31,
+    "You don't need a language for it."
+   ],
+   [
+    6.71,
+    9.24,
+    "You only have to look back."
+   ]
+  ]
+ },
+ "c1_end": {
+  "text": "That night Mara wrote four words, and underlined them twice. She brought me home.",
+  "secs": 6.93,
+  "hash": "a42b08930e95a762",
+  "cues": [
+   [
+    0.11,
+    4.35,
+    "That night Mara wrote four words, and underlined them twice."
+   ],
+   [
+    4.76,
+    6.82,
+    "She brought me home."
+   ]
+  ]
+ },
+ "c2_start": {
+  "text": "A river remembers everything that is put into it. That spring, it began to remember things it should never have been told.",
+  "secs": 8.88,
+  "hash": "5467682ed4b14fe9",
+  "cues": [
+   [
+    0.11,
+    3.41,
+    "A river remembers everything that is put into it."
+   ],
+   [
+    3.82,
+    7.09,
+    "That spring, it began to remember things it should never have"
+   ],
+   [
+    7.09,
+    8.78,
+    "been told."
+   ]
+  ]
+ },
+ "c2_outfall": {
+  "text": "Nobody had hidden it. That was the worst of it. It was simply where no one had thought to look.",
+  "secs": 8.47,
+  "hash": "0f4f0f0a6636fa49",
+  "cues": [
+   [
+    0.11,
+    2.05,
+    "Nobody had hidden it."
+   ],
+   [
+    2.44,
+    4.38,
+    "That was the worst of it."
+   ],
+   [
+    4.77,
+    8.36,
+    "It was simply where no one had thought to look."
+   ]
+  ]
+ },
+ "c2_toto": {
+  "text": "Toto was forty years old, and had never once asked anybody for help.",
+  "secs": 5.49,
+  "hash": "aa64bd533bc2495d",
+  "cues": [
+   [
+    0.11,
+    4.04,
+    "Toto was forty years old, and had never once asked anybody for"
+   ],
+   [
+    4.04,
+    5.38,
+    "help."
+   ]
+  ]
+ },
+ "c2_bottle": {
+  "text": "How do you tell a person that the water is ill? You bring them a piece of it.",
+  "secs": 6.31,
+  "hash": "9b273517a5044776",
+  "cues": [
+   [
+    0.11,
+    3.38,
+    "How do you tell a person that the water is ill?"
+   ],
+   [
+    3.8,
+    6.19,
+    "You bring them a piece of it."
+   ]
+  ]
+ },
+ "c2_end": {
+  "text": "Mara filled six glass bottles that day. Five of them were evidence. The sixth, she kept.",
+  "secs": 9.16,
+  "hash": "63c051e164e9ce01",
+  "cues": [
+   [
+    0.11,
+    3.47,
+    "Mara filled six glass bottles that day."
+   ],
+   [
+    3.88,
+    6.06,
+    "Five of them were evidence."
+   ],
+   [
+    6.47,
+    9.05,
+    "The sixth, she kept."
+   ]
+  ]
+ },
+ "c3_start": {
+  "text": "It would be easier to tell you there were villains. I have looked for them. Mostly, I found people with rent to pay.",
+  "secs": 9.73,
+  "hash": "c3292c0bdddaad06",
+  "cues": [
+   [
+    0.11,
+    3.3,
+    "It would be easier to tell you there were villains."
+   ],
+   [
+    3.71,
+    5.4,
+    "I have looked for them."
+   ],
+   [
+    5.79,
+    9.61,
+    "Mostly, I found people with rent to pay."
+   ]
+  ]
+ },
+ "c3_elias": {
+  "text": "The ranger was a tired man. He had reported that pipe twice. The reports were very neat.",
+  "secs": 8.88,
+  "hash": "311c9363827434f5",
+  "cues": [
+   [
+    0.11,
+    2.61,
+    "The ranger was a tired man."
+   ],
+   [
+    3.0,
+    5.79,
+    "He had reported that pipe twice."
+   ],
+   [
+    6.2,
+    8.78,
+    "The reports were very neat."
+   ]
+  ]
+ },
+ "c3_noah": {
+  "text": "Noah drove the big machine. He ate his lunch alone, facing the trees, as though he owed them something.",
+  "secs": 8.14,
+  "hash": "f394abe8eef16fd1",
+  "cues": [
+   [
+    0.11,
+    2.46,
+    "Noah drove the big machine."
+   ],
+   [
+    2.86,
+    5.64,
+    "He ate his lunch alone, facing the trees,"
+   ],
+   [
+    5.64,
+    8.03,
+    "as though he owed them something."
+   ]
+  ]
+ },
+ "c3_rosa": {
+  "text": "Rosa had outlived two husbands and one council. She was not easily surprised.",
+  "secs": 7.21,
+  "hash": "d74f8da8b01a396b",
+  "cues": [
+   [
+    0.11,
+    3.84,
+    "Rosa had outlived two husbands and one council."
+   ],
+   [
+    4.26,
+    7.12,
+    "She was not easily surprised."
+   ]
+  ]
+ },
+ "c3_fire": {
+  "text": "Four people and one animal, around a fire. It was not a meeting. But things were decided.",
+  "secs": 8.6,
+  "hash": "bb4caaa010ed0742",
+  "cues": [
+   [
+    0.11,
+    3.49,
+    "Four people and one animal, around a fire."
+   ],
+   [
+    3.9,
+    5.76,
+    "It was not a meeting."
+   ],
+   [
+    6.15,
+    8.49,
+    "But things were decided."
+   ]
+  ]
+ },
+ "c4_start": {
+  "text": "The deer had crossed at that place since before there were people to see it. The bridge was for them. The road was for everyone else.",
+  "secs": 9.93,
+  "hash": "ba5b65958a580994",
+  "cues": [
+   [
+    0.11,
+    2.87,
+    "The deer had crossed at that place since before there were"
+   ],
+   [
+    2.87,
+    4.56,
+    "people to see it."
+   ],
+   [
+    4.97,
+    6.72,
+    "The bridge was for them."
+   ],
+   [
+    7.12,
+    9.81,
+    "The road was for everyone else."
+   ]
+  ]
+ },
+ "c4_photos": {
+  "text": "A photograph does not argue. It just stays there, until you look.",
+  "secs": 6.21,
+  "hash": "f1cb862113c9b6ac",
+  "cues": [
+   [
+    0.11,
+    2.64,
+    "A photograph does not argue."
+   ],
+   [
+    3.03,
+    6.12,
+    "It just stays there, until you look."
+   ]
+  ]
+ },
+ "c4_dozer": {
+  "text": "She was knee high. The machine weighed eighteen tonnes. She sat down.",
+  "secs": 7.39,
+  "hash": "9e2b2cc8fb72a9d3",
+  "cues": [
+   [
+    0.11,
+    1.88,
+    "She was knee high."
+   ],
+   [
+    2.27,
+    4.96,
+    "The machine weighed eighteen tonnes."
+   ],
+   [
+    5.35,
+    7.3,
+    "She sat down."
+   ]
+  ]
+ },
+ "c4_noah": {
+  "text": "He told me, later, that he had turned the key before he had decided to.",
+  "secs": 5.39,
+  "hash": "901fd7f5cf534fbc",
+  "cues": [
+   [
+    0.11,
+    3.5,
+    "He told me, later, that he had turned the key before he had"
+   ],
+   [
+    3.5,
+    5.29,
+    "decided to."
+   ]
+  ]
+ },
+ "c4_bridge": {
+  "text": "Eleven planks, one rope, and two men who did not much like each other. By the afternoon, they did.",
+  "secs": 8.47,
+  "hash": "a174932054f876d2",
+  "cues": [
+   [
+    0.11,
+    4.24,
+    "Eleven planks, one rope, and two men who did not much like each"
+   ],
+   [
+    4.24,
+    5.15,
+    "other."
+   ],
+   [
+    5.56,
+    8.36,
+    "By the afternoon, they did."
+   ]
+  ]
+ },
+ "c5_start": {
+  "text": "Upstream, there was a place the old people spoke of, and nobody had seen. They said the river kept it for itself.",
+  "secs": 8.8,
+  "hash": "23a1be706f579e60",
+  "cues": [
+   [
+    0.11,
+    3.23,
+    "Upstream, there was a place the old people spoke of,"
+   ],
+   [
+    3.23,
+    5.11,
+    "and nobody had seen."
+   ],
+   [
+    5.52,
+    8.68,
+    "They said the river kept it for itself."
+   ]
+  ]
+ },
+ "c5_sanctuary": {
+  "text": "I have tried to describe it many times. There was light on the water, and nothing in it was afraid.",
+  "secs": 7.85,
+  "hash": "32fc5d1a29df11dd",
+  "cues": [
+   [
+    0.11,
+    3.2,
+    "I have tried to describe it many times."
+   ],
+   [
+    3.61,
+    7.74,
+    "There was light on the water, and nothing in it was afraid."
+   ]
+  ]
+ },
+ "c5_lily": {
+  "text": "A white lily, that grows in one place on earth. Rosa held it for a long while. Then she put on her good shoes.",
+  "secs": 10.09,
+  "hash": "525982499766838e",
+  "cues": [
+   [
+    0.11,
+    3.8,
+    "A white lily, that grows in one place on earth."
+   ],
+   [
+    4.2,
+    6.81,
+    "Rosa held it for a long while."
+   ],
+   [
+    7.22,
+    9.97,
+    "Then she put on her good shoes."
+   ]
+  ]
+ },
+ "c5_plant": {
+  "text": "You do not save a forest. You put one thing in the ground, and then another. And you keep turning up.",
+  "secs": 8.93,
+  "hash": "1c51df91c5edcd0a",
+  "cues": [
+   [
+    0.11,
+    2.52,
+    "You do not save a forest."
+   ],
+   [
+    2.92,
+    6.22,
+    "You put one thing in the ground, and then another."
+   ],
+   [
+    6.63,
+    8.84,
+    "And you keep turning up."
+   ]
+  ]
+ },
+ "c5_sunset": {
+  "text": "That evening they all came down to the river. Nobody had called them.",
+  "secs": 5.83,
+  "hash": "0adb4864569b6711",
+  "cues": [
+   [
+    0.11,
+    3.11,
+    "That evening they all came down to the river."
+   ],
+   [
+    3.51,
+    5.72,
+    "Nobody had called them."
+   ]
+  ]
+ },
+ "c5_end": {
+  "text": "People ask me how it was done. They want to hear about the petition, and the law. I tell them that a capybara came, and sat beside me. I was the ranger, you see. I had the hat. She did the rest.",
+  "secs": 17.92,
+  "hash": "045c78a9cdcc308e",
+  "cues": [
+   [
+    0.11,
+    2.55,
+    "People ask me how it was done."
+   ],
+   [
+    2.96,
+    4.96,
+    "They want to hear about the petition,"
+   ],
+   [
+    4.96,
+    6.28,
+    "and the law."
+   ],
+   [
+    6.67,
+    10.5,
+    "I tell them that a capybara came, and sat beside me."
+   ],
+   [
+    10.91,
+    13.47,
+    "I was the ranger, you see."
+   ],
+   [
+    13.86,
+    15.39,
+    "I had the hat."
+   ],
+   [
+    15.78,
+    17.82,
+    "She did the rest."
+   ]
+  ]
+ },
+ "s_duckling": {
+  "text": "There were supposed to be five.",
+  "secs": 2.93,
+  "hash": "9a335f48ad875c97",
+  "cues": [
+   [
+    0.11,
+    2.81,
+    "There were supposed to be five."
+   ]
+  ]
+ },
+ "s_stream": {
+  "text": "A quiet stream is not a peaceful one. Something ought to be singing.",
+  "secs": 6.24,
+  "hash": "a63fdd8eb3711309",
+  "cues": [
+   [
+    0.11,
+    3.3,
+    "A quiet stream is not a peaceful one."
+   ],
+   [
+    3.69,
+    6.13,
+    "Something ought to be singing."
+   ]
+  ]
+ },
+ "s_toto": {
+  "text": "Toto collected places, the way other turtles collect moss.",
+  "secs": 5.11,
+  "hash": "7c814b514b0ee56c",
+  "cues": [
+   [
+    0.11,
+    4.99,
+    "Toto collected places, the way other turtles collect moss."
+   ]
+  ]
+ },
+ "s_fireflies": {
+  "text": "If you sit still enough, the dark comes over to see what you are.",
+  "secs": 4.7,
+  "hash": "7ed9b5221e9b229c",
+  "cues": [
+   [
+    0.11,
+    3.49,
+    "If you sit still enough, the dark comes over to see what you"
+   ],
+   [
+    3.49,
+    4.6,
+    "are."
+   ]
+  ]
+ },
+ "s_luma": {
+  "text": "Luma had tried four trees that year. The first three were now a road.",
+  "secs": 6.55,
+  "hash": "a3e72a4350efdf60",
+  "cues": [
+   [
+    0.11,
+    3.18,
+    "Luma had tried four trees that year."
+   ],
+   [
+    3.58,
+    6.42,
+    "The first three were now a road."
+   ]
+  ]
+ },
+ "s_return": {
+  "text": "It takes a long time to teach an animal that a place is safe. It takes a friend rather less.",
+  "secs": 7.55,
+  "hash": "3f5a961bf47750ab",
+  "cues": [
+   [
+    0.11,
+    4.29,
+    "It takes a long time to teach an animal that a place is safe."
+   ],
+   [
+    4.69,
+    7.44,
+    "It takes a friend rather less."
+   ]
+  ]
+ }
+}
