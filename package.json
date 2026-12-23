@@ -1,0 +1,23 @@
+{
+  "name": "riverbound",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "RIVERBOUND - a cozy 3D environmental adventure game built with Three.js",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.5"
+  }
+}
